@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seapink Cottage — Seacliff, East Lothian | Concept</title>
+<meta name="description" content="A four-bedroom self-catering cottage above Seacliff Beach, East Lothian. Sleeps eight, from £205 a night.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#26312C;
+  --ink-soft:#57635B;
+  --thrift:#C97C90;
+  --thrift-deep:#A65C71;
+  --rockpool:#3F6B62;
+  --rockpool-deep:#2A4741;
+  --sandstone:#D9C6A0;
+  --sandstone-deep:#BFA576;
+  --foam:#F7F2E7;
+  --paper:#FCFAF4;
+  --horizon:#7C93A0;
+  --edge:rgba(38,49,44,.16);
+  --edge-soft:rgba(38,49,44,.08);
+
+  --display:'Fraunces','Iowan Old Style',Georgia,serif;
+  --body:'Work Sans',system-ui,-apple-system,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+
+  --wrap:1180px;
+  --gutter:clamp(20px,5vw,64px);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important;}
+}
+section[id]{scroll-margin-top:96px;}
+html{overflow-x:clip;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:2.5px solid var(--rockpool-deep);outline-offset:3px;border-radius:2px;}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter);}
+
+/* ---------- demo flag ---------- */
+.demo-flag{background:var(--ink);color:var(--foam);font-family:var(--mono);font-size:12px;letter-spacing:.02em;text-align:center;padding:11px 16px;line-height:1.55;}
+.demo-flag strong{color:var(--thrift);}
+
+/* ---------- eyebrow ---------- */
+.eyebrow{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--rockpool-deep);margin:0 0 16px;display:flex;align-items:center;gap:9px;}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--thrift);flex:none;}
+.eyebrow--light{color:var(--sandstone);}
+.eyebrow--light::before{background:var(--thrift);}
+
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0;color:var(--ink);}
+h1{font-weight:500;}
+em{font-style:italic;color:var(--thrift-deep);}
+
+/* ---------- sprig divider (signature motif, used sparingly) ---------- */
+.sprig{width:34px;height:20px;flex:none;color:var(--thrift);}
+.divider{display:flex;align-items:center;gap:16px;margin:0 0 28px;}
+.divider .line{flex:1;height:1px;background:var(--edge);}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:40;background:rgba(252,250,244,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--edge-soft);}
+header{overflow:visible;}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand .sprig{width:26px;height:26px;}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;}
+.brand-name{font-family:var(--display);font-weight:600;font-size:19px;color:var(--ink);}
+.brand-sub{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);}
+nav.links{display:flex;align-items:center;gap:30px;}
+nav.links a{font-size:14.5px;font-weight:500;color:var(--ink-soft);transition:color .18s;}
+nav.links a:hover{color:var(--rockpool-deep);}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid transparent;transition:transform .18s,background .18s,border-color .18s;white-space:nowrap;}
+.btn-primary{background:var(--rockpool-deep);color:var(--foam);}
+.btn-primary:hover{background:var(--ink);transform:translateY(-1px);}
+.btn-outline{border-color:var(--edge);color:var(--ink);}
+.btn-outline:hover{border-color:var(--rockpool-deep);color:var(--rockpool-deep);}
+.nav-toggle{display:none;background:none;border:1px solid var(--edge);border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{content:"";display:block;width:19px;height:2px;background:var(--ink);position:relative;transition:transform .2s;}
+.nav-toggle span::before{position:absolute;top:-6px;}
+.nav-toggle span::after{position:absolute;top:6px;}
+
+@media (max-width:880px){
+  nav.links{position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;padding:0 var(--gutter);gap:0;max-height:0;opacity:0;overflow:hidden;border-bottom:1px solid var(--edge-soft);transition:max-height .28s ease,opacity .2s ease,padding .28s ease;}
+  nav.links.open{max-height:420px;opacity:1;padding:22px var(--gutter) 30px;gap:20px;}
+  nav.links a{font-size:19px;}
+  .nav-toggle{display:flex;}
+  .nav-cta-desktop{display:none;}
+}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 84px;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center;}
+.hero h1{font-size:clamp(34px,4.6vw,54px);max-width:15ch;}
+.hero-sub{margin:22px 0 30px;font-size:17.5px;color:var(--ink-soft);max-width:46ch;line-height:1.65;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px;}
+.fact-strip{display:flex;flex-wrap:wrap;gap:10px 26px;padding-top:24px;border-top:1px solid var(--edge);}
+.fact{font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--ink-soft);display:flex;align-items:center;gap:8px;}
+.fact strong{color:var(--ink);font-weight:600;}
+.fact::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--rockpool);flex:none;}
+
+/* ---------- placeholder blob frames ---------- */
+.ph{position:relative;background:
+    repeating-radial-gradient(circle at 28% 22%, rgba(255,255,255,.10) 0 2px, transparent 2px 24px),
+    linear-gradient(155deg, var(--sandstone-deep), var(--rockpool) 62%, var(--rockpool-deep) 130%);
+  border:1px solid var(--edge);
+}
+.ph::after{content:attr(data-label);position:absolute;left:16px;bottom:14px;font-family:var(--mono);font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:var(--foam);background:rgba(38,49,44,.6);padding:5px 10px;border-radius:999px;}
+.ph--warm{background:
+    repeating-radial-gradient(circle at 32% 68%, rgba(255,255,255,.10) 0 2px, transparent 2px 24px),
+    linear-gradient(155deg, var(--thrift), var(--sandstone-deep) 55%, var(--rockpool-deep) 130%);}
+.ph--cool{background:
+    repeating-radial-gradient(circle at 70% 30%, rgba(255,255,255,.10) 0 2px, transparent 2px 24px),
+    linear-gradient(200deg, var(--horizon), var(--rockpool) 60%, var(--ink) 135%);}
+.ph--dusk{background:
+    repeating-radial-gradient(circle at 50% 55%, rgba(255,255,255,.09) 0 2px, transparent 2px 20px),
+    linear-gradient(125deg, var(--rockpool-deep), var(--thrift-deep) 58%, var(--sandstone) 140%);}
+.blob-a{border-radius:66% 34% 41% 59%/38% 63% 37% 62%;min-height:380px;}
+.blob-b{border-radius:42% 58% 48% 52%/58% 44% 56% 42%;}
+.blob-c{border-radius:54% 46% 62% 38%/40% 52% 48% 60%;}
+.blob-d{border-radius:38% 62% 44% 56%/56% 40% 60% 44%;}
+.blob-e{border-radius:58% 42% 40% 60%/46% 60% 40% 54%;}
+
+.hero-figure{position:relative;}
+.hero-figure .accent-blob{position:absolute;width:34%;aspect-ratio:1/.9;left:-8%;bottom:-10%;border-radius:44% 56% 38% 62%/56% 42% 58% 44%;border:1px solid var(--edge);box-shadow:0 10px 28px rgba(38,49,44,.16);}
+.hero-figure .accent-blob::after{content:none;}
+
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero{padding:44px 0 60px;}
+  .blob-a{min-height:280px;border-radius:52% 48% 44% 56%/42% 48% 52% 58%;}
+  .hero-figure .accent-blob{width:30%;left:-6%;bottom:-8%;}
+}
+
+/* ---------- promise band ---------- */
+.promise{padding:56px 0;background:var(--rockpool-deep);color:var(--foam);}
+.promise .wrap{display:grid;grid-template-columns:.6fr 1fr;gap:40px;align-items:start;}
+.promise h2{color:var(--foam);font-size:clamp(24px,3vw,32px);max-width:14ch;}
+.promise p{color:rgba(247,242,231,.86);font-size:16.5px;max-width:56ch;line-height:1.7;margin:0;}
+@media (max-width:860px){.promise .wrap{grid-template-columns:1fr;gap:18px;}}
+
+/* ---------- gallery ---------- */
+.gallery{padding:88px 0;}
+.section-head{max-width:60ch;margin-bottom:44px;}
+.section-head h2{font-size:clamp(26px,3.4vw,38px);}
+.gallery-scatter{display:grid;grid-template-columns:1.3fr 1fr;gap:26px;}
+.g1{grid-column:1;grid-row:1/3;min-height:440px;}
+.g2{grid-column:2;grid-row:1;min-height:210px;}
+.g3{grid-column:2;grid-row:2;min-height:210px;}
+.g4{grid-column:1/3;grid-row:3;min-height:260px;margin-top:6px;}
+@media (max-width:860px){
+  .gallery-scatter{display:flex;flex-direction:column;gap:20px;}
+  .gallery-scatter .ph{margin:0 !important;}
+  .gallery-scatter .g1{min-height:300px;}
+  .gallery-scatter .g2{min-height:200px;}
+  .gallery-scatter .g3{min-height:230px;}
+  .gallery-scatter .g4{min-height:170px;}
+}
+
+/* ---------- local area ---------- */
+.coast{padding:80px 0;background:var(--foam);}
+.coast-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;}
+.coast-copy p{color:var(--ink-soft);font-size:16.5px;line-height:1.75;margin:0 0 16px;}
+.coast-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px;}
+.coast-list li{display:flex;gap:12px;font-size:15px;color:var(--ink);}
+.coast-list .sprig{width:18px;height:18px;margin-top:2px;}
+@media (max-width:860px){.coast-grid{grid-template-columns:1fr;}}
+
+/* ---------- host ---------- */
+.host{padding:70px 0;}
+.host-card{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;border:1px solid var(--edge);border-radius:28px;padding:clamp(24px,4vw,44px);background:var(--paper);}
+.host-portrait{width:104px;height:104px;border-radius:58% 42% 46% 54%/48% 56% 44% 52%;flex:none;background:linear-gradient(155deg,var(--sandstone),var(--thrift) 130%);border:1px solid var(--edge);position:relative;}
+.host-portrait::after{content:"Placeholder";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:9px;color:var(--foam);text-align:center;}
+.host-copy p{margin:6px 0 0;color:var(--ink-soft);font-size:15.5px;max-width:56ch;}
+.host-copy .name{font-family:var(--display);font-size:20px;font-weight:600;}
+@media (max-width:560px){.host-card{grid-template-columns:1fr;text-align:left;}}
+
+/* ---------- stay / rates ---------- */
+.stay{padding:88px 0;background:var(--ink);color:var(--foam);}
+.stay .eyebrow{color:var(--sandstone);}
+.stay .eyebrow::before{background:var(--thrift);}
+.stay h2{color:var(--foam);font-size:clamp(26px,3.4vw,38px);max-width:16ch;}
+.stay-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);margin-top:40px;align-items:start;}
+.rate-card{border:1px solid rgba(247,242,231,.18);border-radius:24px;padding:clamp(24px,3vw,36px);}
+.rate-price{display:flex;align-items:baseline;gap:8px;margin-bottom:6px;}
+.rate-price .amount{font-family:var(--display);font-size:44px;font-weight:600;}
+.rate-price .unit{font-family:var(--mono);font-size:13px;color:var(--sandstone);}
+.rate-note{font-size:14px;color:rgba(247,242,231,.72);margin:0 0 26px;}
+.rate-facts{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:12px;font-size:14.5px;}
+.rate-facts li{display:flex;gap:10px;color:rgba(247,242,231,.9);}
+.rate-facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--thrift);margin-top:7px;flex:none;}
+.booking-widget{border:1px solid rgba(247,242,231,.18);border-radius:24px;padding:clamp(24px,3vw,36px);background:rgba(247,242,231,.04);}
+.bw-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+.bw-field{border:1px dashed rgba(247,242,231,.3);border-radius:12px;padding:12px 14px;cursor:default;}
+.bw-field label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--sandstone);margin-bottom:5px;}
+.bw-field .val{font-size:14.5px;color:rgba(247,242,231,.55);}
+.bw-cta{width:100%;justify-content:center;margin-top:6px;padding:15px 22px;font-size:15px;}
+.bw-caption{font-size:12.5px;color:rgba(247,242,231,.6);margin:14px 0 0;line-height:1.6;}
+.bw-contact{font-size:13.5px;color:var(--foam);margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(247,242,231,.14);}
+.bw-contact a{text-decoration:underline;text-underline-offset:2px;}
+@media (max-width:860px){.stay-grid{grid-template-columns:1fr;}}
+
+/* ---------- media upsell aside ---------- */
+.upsell{padding:54px 0;}
+.upsell-box{border:1px dashed var(--edge);border-radius:20px;padding:clamp(22px,3vw,32px);display:flex;flex-wrap:wrap;align-items:center;gap:20px;justify-content:space-between;}
+.upsell-box p{margin:0;color:var(--ink-soft);font-size:15px;max-width:56ch;}
+.upsell-box strong{color:var(--ink);}
+
+/* ---------- mobile sticky cta ---------- */
+.mobile-cta-bar{display:none;}
+@media (max-width:880px){
+  .mobile-cta-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;justify-content:center;padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));background:rgba(252,250,244,.97);backdrop-filter:blur(6px);border-top:1px solid var(--edge-soft);transform:translateY(100%);transition:transform .25s ease;pointer-events:none;}
+  .mobile-cta-bar.visible{transform:translateY(0);pointer-events:auto;}
+  .mobile-cta-bar .btn{width:100%;justify-content:center;padding:14px 22px;}
+}
+@media (prefers-reduced-motion:reduce){.mobile-cta-bar{transition:none;}}
+
+/* ---------- footer ---------- */
+footer{padding:44px 0 40px;border-top:1px solid var(--edge);}
+.footer-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;}
+footer p{margin:0;font-size:13px;color:var(--ink-soft);}
+.footer-badge{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--rockpool-deep);border:1px solid var(--edge);border-radius:999px;padding:7px 14px;}
+</style>
+</head>
+<body>
+
+<div class="demo-flag">Unpublished concept — <strong>not affiliated with or authorised by Seapink Cottage.</strong> Their live booking system already works; this shows a distinctive, on-brand alternative to the off-the-shelf template it currently runs on. No fabricated reviews, prices or facts.</div>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="#top" class="brand" aria-label="Seapink Cottage — home">
+      <svg class="sprig" viewBox="0 0 34 20" fill="none" aria-hidden="true">
+        <path d="M2 18C6 10 10 6 17 2C24 6 28 10 32 18" stroke="var(--rockpool-deep)" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="17" cy="3" r="3" fill="var(--thrift)"/>
+        <circle cx="9" cy="9" r="2.3" fill="var(--thrift)"/>
+        <circle cx="25" cy="9" r="2.3" fill="var(--thrift)"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Seapink Cottage</span>
+        <span class="brand-sub">Seacliff · East Lothian</span>
+      </span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#overview">Overview</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#coast">The Coast</a>
+      <a href="#stay">Rates &amp; Stay</a>
+      <a href="#contact" class="nav-cta-desktop btn btn-primary">Check availability</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Seacliff Beach, East Lothian</p>
+        <h1>Sea pink grows where the wind is fiercest — this cottage was <em>named</em> for it.</h1>
+        <p class="hero-sub">A four-bedroom retreat above Seacliff Beach, close to Scotland's smallest harbour. Built for the kind of holiday where the biggest decision is which rockpool to check next.</p>
+        <div class="hero-actions">
+          <a href="#stay" class="btn btn-primary">Check availability</a>
+          <a href="#gallery" class="btn btn-outline">See the cottage</a>
+        </div>
+        <div class="fact-strip">
+          <span class="fact"><strong>4</strong>&nbsp;bedrooms</span>
+          <span class="fact">Sleeps&nbsp;<strong>8</strong></span>
+          <span class="fact">From&nbsp;<strong>£205</strong>/night</span>
+          <span class="fact"><strong>3-night</strong> minimum</span>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <div class="ph blob-a ph--dusk" role="img" aria-label="Placeholder image — Seapink Cottage exterior above Seacliff Beach, East Lothian" data-label="Placeholder — real photography"></div>
+        <div class="ph accent-blob ph--warm" role="img" aria-label="Placeholder image — a closer rockpool detail" data-label=""></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise">
+    <div class="wrap">
+      <h2>A cottage that earns its name.</h2>
+      <p>Sea pink — thrift — is one of the few things that holds on along this stretch of coast, clinging to bare rock where the wind never really stops. Seacliff is quieter than North Berwick and wilder for it: a shingle beach, a tiny stone harbour, and long views out to Bass Rock. The cottage sits above it, built for guests who came for exactly that.</p>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Inside &amp; out</p>
+        <h2>Four bedrooms, a proper kitchen, and a view worth getting up for.</h2>
+      </div>
+      <div class="gallery-scatter">
+        <div class="ph blob-b ph--warm g1" role="img" aria-label="Placeholder image — open-plan kitchen and dining area" data-label="Placeholder"></div>
+        <div class="ph blob-c g2" role="img" aria-label="Placeholder image — living room with sea view" data-label="Placeholder"></div>
+        <div class="ph blob-d ph--cool g3" role="img" aria-label="Placeholder image — one of the four bedrooms" data-label="Placeholder"></div>
+        <div class="ph blob-e ph--dusk g4" role="img" aria-label="Placeholder image — Seacliff's harbour and the coastline toward Bass Rock" data-label="Placeholder"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="coast" id="coast">
+    <div class="wrap coast-grid">
+      <div class="ph blob-c ph--warm" role="img" aria-label="Placeholder image — the coastal path near Seacliff Beach" data-label="Placeholder" style="min-height:340px;"></div>
+      <div class="coast-copy">
+        <p class="eyebrow">The Coast</p>
+        <h2 style="font-size:clamp(24px,3vw,34px);max-width:14ch;margin-bottom:18px;">Seacliff is the quiet end of East Lothian's coastline.</h2>
+        <p>It's home to what's often called Scotland's smallest harbour, cut into the rock below the cottage, and a wide shingle beach that rarely feels crowded. John Muir Country Park and North Berwick are both within easy reach if guests want a change of pace.</p>
+        <ul class="coast-list">
+          <li><svg class="sprig" viewBox="0 0 34 20" fill="none" aria-hidden="true"><path d="M2 18C6 10 10 6 17 2C24 6 28 10 32 18" stroke="var(--rockpool-deep)" stroke-width="1.4" stroke-linecap="round"/><circle cx="17" cy="3" r="2.6" fill="var(--thrift)"/></svg>Scotland's smallest harbour, a short walk from the door</li>
+          <li><svg class="sprig" viewBox="0 0 34 20" fill="none" aria-hidden="true"><path d="M2 18C6 10 10 6 17 2C24 6 28 10 32 18" stroke="var(--rockpool-deep)" stroke-width="1.4" stroke-linecap="round"/><circle cx="17" cy="3" r="2.6" fill="var(--thrift)"/></svg>Seacliff Beach — shingle, sheltered, and usually quiet</li>
+          <li><svg class="sprig" viewBox="0 0 34 20" fill="none" aria-hidden="true"><path d="M2 18C6 10 10 6 17 2C24 6 28 10 32 18" stroke="var(--rockpool-deep)" stroke-width="1.4" stroke-linecap="round"/><circle cx="17" cy="3" r="2.6" fill="var(--thrift)"/></svg>John Muir Country Park and North Berwick nearby</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="host">
+    <div class="wrap">
+      <div class="host-card">
+        <div class="host-portrait" role="img" aria-label="Placeholder portrait — host Lorna"></div>
+        <div class="host-copy">
+          <p class="eyebrow" style="margin-bottom:6px;">Your host</p>
+          <p class="name">Lorna</p>
+          <p>Seapink Cottage is looked after directly by its host — real answers to real questions about the cottage and the coast, not a call centre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stay" id="stay">
+    <div class="wrap">
+      <p class="eyebrow">Rates &amp; Stay</p>
+      <h2>Straightforward pricing, no surprises at checkout.</h2>
+      <div class="stay-grid">
+        <div class="rate-card">
+          <div class="rate-price"><span class="amount">£205</span><span class="unit">/ night</span></div>
+          <p class="rate-note">3-night minimum stay</p>
+          <ul class="rate-facts">
+            <li>4 bedrooms, sleeps 8</li>
+            <li>Self-catering, full kitchen</li>
+            <li>Seacliff Beach on the doorstep</li>
+            <li>Direct booking, no third-party fees</li>
+          </ul>
+        </div>
+        <div class="booking-widget" id="contact">
+          <p class="eyebrow" style="margin-bottom:18px;">Check availability</p>
+          <div class="bw-row">
+            <div class="bw-field"><label for="ci">Check in</label><span class="val" id="ci">Select a date</span></div>
+            <div class="bw-field"><label for="co">Check out</label><span class="val" id="co">Select a date</span></div>
+          </div>
+          <div class="bw-field" style="margin-bottom:6px;"><label for="gu">Guests</label><span class="val" id="gu">Up to 8</span></div>
+          <button class="btn btn-primary bw-cta" type="button" id="bwCta">Check availability</button>
+          <p class="bw-caption">Concept preview — in the finished site this connects straight to your existing booking calendar, so nothing changes for how guests actually book.</p>
+          <p class="bw-contact">Questions before you book? <a href="mailto:hello@seapinkcottage.co.uk">hello@seapinkcottage.co.uk</a> · <a href="tel:+447866780078">07866 780078</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="upsell">
+    <div class="wrap">
+      <div class="upsell-box">
+        <p>Longshore Studio also shoots <strong>photography, 360 walkthroughs and drone footage</strong> for holiday lets like this — from £250, whenever it's useful.</p>
+        <a href="mailto:hello@longshorestudio.co.uk" class="btn btn-outline">Ask about media</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>Concept design — unpublished demonstration, not a live website.</p>
+    <span class="footer-badge">Built by Longshore Studio</span>
+  </div>
+</footer>
+
+<div class="mobile-cta-bar" id="mobileCtaBar">
+  <a href="#stay" class="btn btn-primary">Check availability</a>
+</div>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  if(!toggle||!links) return;
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+  var bwCta = document.getElementById('bwCta');
+  if(bwCta){
+    bwCta.addEventListener('click', function(){
+      bwCta.textContent = 'This is a concept — real dates connect on the live site';
+      setTimeout(function(){ bwCta.textContent = 'Check availability'; }, 2600);
+    });
+  }
+
+  var mobileBar = document.getElementById('mobileCtaBar');
+  var stayEl = document.getElementById('stay');
+  var heroEl = document.querySelector('.hero');
+  if(mobileBar && stayEl && heroEl && 'IntersectionObserver' in window){
+    var pastHero = false;
+    var inStay = false;
+    var update = function(){ mobileBar.classList.toggle('visible', pastHero && !inStay); };
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ pastHero = !e.isIntersecting; });
+      update();
+    }, {rootMargin:'0px'}).observe(heroEl);
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ inStay = e.isIntersecting; });
+      update();
+    }, {rootMargin:'0px'}).observe(stayEl);
+  }
+})();
+</script>
+
+</body>
+</html>
